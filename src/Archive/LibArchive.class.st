@@ -2246,7 +2246,7 @@ LibArchive >> win32LibraryName [
 
 	^ FFIWindowsLibraryFinder new
 		userPaths: #('./CIG/lib');
-		findLibrary: 'archive.dll'
+		findAnyLibrary: #('libarchive.dll' 'archive.dll')
 ]
 
 { #category : 'public - archive' }
